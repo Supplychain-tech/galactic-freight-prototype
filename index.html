@@ -1,0 +1,23 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Galactic Freight: The Last Mile</title>
+  <style>
+    body { background-color: black; color: lime; font-family: monospace; text-align: center; }
+    canvas { border: 2px solid lime; margin-top: 20px; }
+    #ui { margin-top: 20px; }
+  </style>
+</head>
+<body>
+  <h1>Galactic Freight: The Last Mile</h1>
+  <canvas id="gameCanvas" width="512" height="512"></canvas>
+  <div id="ui">
+    <p>Place conveyor tiles to deliver cargo. Avoid asteroids.</p>
+    <p>Moves: <span id="moves">0</span> | Budget: <span id="budget">1000</span></p>
+    <button onclick="resetGame()">Restart</button>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
